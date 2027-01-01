@@ -20,17 +20,15 @@
 
 <h2 align="center"> Self-taught<img src="./assets/animated-flame-01.gif" width="14px"/> and passionate<img src="./assets/animated-flame-01.gif" width="14px"/> about coding! </h2><br>
 
--   👨‍💻 I'm Jarrian(godkingjay)👋, a Computer Science graduate from the Philippines. <br><br><br>
-
--   🌳 I’m currently learning AI and ML using Python! <br><br><br>
+-   👨‍💻 I'm Jarrian (godkingjay) 👋, a full-stack developer and computer science graduate from the Philippines. <br><br><br>
 
 -   🐾 I’m looking to network and make friends here! <br><br><br>
 
--   🌊 2024 Goals: Learn AI and Machine Learning and Contribute to Open Source Projects. <br><br><br>
+-   🌊 I build web apps, desktop tools, game mods, and open-source projects. <br><br><br>
 
 -   ☕ Interests: Science, Math, Coffee, and Coding. <br><br><br>
 
--   <img src="https://github.githubassets.com/images/icons/emoji/octocat.png" height="16px"/> Hobbies: Sleeping, Reading, Anime, Manga, Web Novel, and Facebook. <br><br>
+-   <img src="https://github.githubassets.com/images/icons/emoji/octocat.png" height="16px"/> Hobbies: Sleeping, Reading, Anime, Manga, Web Novels, and Facebook. <br><br>
 
 <h2></h2>
 
@@ -84,7 +82,7 @@
   <br>
 
   <a href="https://wakatime.com/@godkingjay" target="_blank">
-    <img src="https://github-readme-stats-umber-kappa.vercel.app/api/wakatime?username=godkingjay&theme=radical&layout=compact" alt="Wakatime Coding Time" width="540px">
+    <img src="https://wakatime.com/badge/user/a6c419f6-5e53-48c5-a3c1-5466a50a4c09.svg" alt="Total coding time on WakaTime">
   </a>
   <br>
   
@@ -122,8 +120,8 @@
 <img src="./assets/animated-flame-01.gif" width="16px" align="right"/>
 
 <div align="center">
-  <h2> 🏆 My Github Stats <img src="./assets/borderseparator.gif"/></h2><br>
-  <img src="https://github-profile-trophy.vercel.app/?username=godkingjay&theme=radical&no-frame=true&no-bg=true&rank=SECRET,SSS,SS,S,AAA,AA" width="100%" alt="Trophy" align="middle" /> <br><h2></h2><br>
+  <h2> 🏆 My GitHub Stats <img src="./assets/borderseparator.gif"/></h2><br>
+  <img src="https://github-trophies.vercel.app/?username=godkingjay&theme=radical&no-frame=true&no-bg=true&rank=SECRET,SSS,SS,S,AAA,AA" width="100%" alt="Trophy" align="middle" /> <br><h2></h2><br>
   <img src="https://streak-stats.demolab.com?user=godkingjay&theme=radical" width="49%" alt="streaks graph" />
   <img src="https://github-readme-stats-umber-kappa.vercel.app/api?username=godkingjay&theme=radical&show_icons=true&count_private=true" width="49%" alt="stats graph" />
 </div> <br>
