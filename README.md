@@ -82,7 +82,7 @@
   <br>
 
   <a href="https://wakatime.com/@godkingjay" target="_blank">
-    <img src="https://wakatime.com/badge/user/a6c419f6-5e53-48c5-a3c1-5466a50a4c09.svg" alt="Total coding time on WakaTime">
+    <img src="https://github-readme-stats-umber-kappa.vercel.app/api/wakatime?username=godkingjay&theme=radical&layout=compact&langs_count=8" alt="WakaTime language usage" width="540px">
   </a>
   <br>
   
