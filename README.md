@@ -82,7 +82,7 @@
   <br>
 
   <a href="https://wakatime.com/@godkingjay" target="_blank">
-    <img src="https://github-readme-stats-umber-kappa.vercel.app/api/wakatime?username=godkingjay&theme=radical&layout=compact&langs_count=8" alt="WakaTime language usage" width="540px">
+    <img src="https://github-readme-stats-umber-kappa.vercel.app/api/wakatime?username=godkingjay&theme=radical&layout=compact&display_format=time" alt="WakaTime language usage" width="540px">
   </a>
   <br>
   
